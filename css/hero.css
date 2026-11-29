@@ -14,3 +14,8 @@
   .hero__visual{height:56svh}
   .hero__visual::after{display:none}
 }
+/* Inner pages share the hero layout, shorter, so no page opens without a photograph */
+.hero--page{min-height:68svh}
+.hero--page .hero__copy{padding-top:136px;padding-bottom:72px}
+.hero--page .areas{margin-top:4px}
+@media (max-width:860px){.hero--page{min-height:0}.hero--page .hero__copy{padding:132px 24px 40px}.hero--page .hero__visual{height:44svh}}

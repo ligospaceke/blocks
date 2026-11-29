@@ -1,4 +1,5 @@
 // Names, specs and photos live here. Prices are managed from admin.html (stored in data/prices.json).
+// image: the photo shown on the product card. Mawe ya 7 has none yet, so it shows the brand tile.
 // Until a price is set, the site tells customers to contact you for it.
 export const categories = [
   { id: 'blocks', label: 'Blocks' },
@@ -6,13 +7,12 @@ export const categories = [
   { id: 'sand', label: 'Sand and ballast' },
 ];
 export const products = [
-  { id: 'mawe-9', category: 'blocks', name: 'Mawe ya 9', spec: '9 inch building stone', use: 'Walling', unit: 'piece', price: null, available: true, image: null },
+  { id: 'mawe-9', category: 'blocks', name: 'Mawe ya 9', spec: '9 inch building stone', use: 'Walling', unit: 'piece', price: null, available: true, image: 'assets/images/mawe-9.jpg' },
   { id: 'mawe-7', category: 'blocks', name: 'Mawe ya 7', spec: '7 inch building stone', use: 'Walling', unit: 'piece', price: null, available: true, image: null },
-  { id: 'mawe-5', category: 'blocks', name: 'Mawe ya 5', spec: '5 inch building stone', use: 'Walling', unit: 'piece', price: null, available: true, image: null },
-  { id: 'foundation-stone', category: 'blocks', name: 'Foundation stone', spec: 'Sold by the truck load', use: 'Foundations', unit: 'load', price: null, available: true, image: null },
+  { id: 'mawe-5', category: 'blocks', name: 'Mawe ya 5', spec: '5 inch building stone', use: 'Walling', unit: 'piece', price: null, available: true, image: 'assets/images/mawe-5.jpg' },
   { id: 'brick-machine', category: 'bricks', name: 'Machine-cut bricks', spec: 'Cut and shaped by machine', use: 'Walling', unit: 'piece', price: null, available: true, image: 'assets/images/machine-1.jpg' },
-  { id: 'brick-cast', category: 'bricks', name: 'Cast bricks', spec: 'Cast in moulds', use: 'Walling', unit: 'piece', price: null, available: true, image: null },
-  { id: 'brick-other', category: 'bricks', name: 'Other bricks', spec: 'Tell us the type and size you need', use: 'On request', unit: 'piece', price: null, available: true, image: null },
+  { id: 'brick-cast', category: 'bricks', name: 'Cast bricks', spec: 'Cast in moulds', use: 'Walling', unit: 'piece', price: null, available: true, image: 'assets/images/block-wall.jpg' },
+  { id: 'brick-other', category: 'bricks', name: 'Other bricks', spec: 'Tell us the type and size you need', use: 'On request', unit: 'piece', price: null, available: true, image: 'assets/images/bricks-red.jpg' },
   { id: 'sand-river', category: 'sand', name: 'River sand', spec: 'Sold by the truck load', use: 'Building and concrete work', unit: 'load', price: null, available: true, image: 'assets/images/sand-heaps.jpg' },
   { id: 'ballast', category: 'sand', name: 'Ballast', spec: 'Sold by the truck load', use: 'Concrete and base work', unit: 'load', price: null, available: true, image: 'assets/images/ballast-1.jpg' },
 ];

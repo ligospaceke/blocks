@@ -13,4 +13,8 @@ export const gallery = [
   { src: 'assets/images/stone-wall-2.jpg', alt: 'Stacked blocks beside a heap of ballast', w: 1280, h: 383 },
   { src: 'assets/images/ballast-2.jpg', alt: 'A tall heap of ballast', w: 1280, h: 853 },
   { src: 'assets/images/faw-tipper.jpg', alt: 'A tipper raising its body to tip blocks', w: 500, h: 330 },
+  { src: 'assets/images/mawe-9.jpg', alt: 'Grey building stones stacked on top of each other', w: 500, h: 591 },
+  { src: 'assets/images/block-wall.jpg', alt: 'A wall of cast blocks laid in courses', w: 500, h: 377 },
+  { src: 'assets/images/mawe-5.jpg', alt: 'Tall grey stones standing upright in a pile', w: 500, h: 462 },
+  { src: 'assets/images/bricks-red.jpg', alt: 'Red bricks laid out in a pattern', w: 500, h: 500 },
 ];

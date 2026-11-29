@@ -4,7 +4,7 @@
   --font-body:'IBM Plex Sans',system-ui,sans-serif;
   --r-tag:4px;--r-ctl:8px;--r-card:12px;--r-panel:16px;
   --container:1360px;
-  --section:clamp(96px,12vw,176px);
+  --section:clamp(72px,8vw,120px);
   --ease:cubic-bezier(.22,1,.36,1);
   --ease-cine:cubic-bezier(.76,0,.24,1);
   --accent:#EE9B62;--accent-hover:#F3AB78;--on-accent:#1E1208;
@@ -15,6 +15,7 @@
   --hair:rgba(16,32,46,.12);--hair-strong:rgba(16,32,46,.28);
   --brand:#507EA6;--brand-ink:#2E5F8A;--topo:rgba(80,126,166,.24);
   --panel:#12263A;--footer:#0E1D2C;
+  --veil:color-mix(in srgb,var(--bg) 82%,transparent);
   color-scheme:light;
 }
 [data-theme="dark"]{
@@ -23,5 +24,6 @@
   --hair:rgba(232,238,243,.12);--hair-strong:rgba(232,238,243,.26);
   --brand:#6F9FC9;--brand-ink:#8DB6DA;--topo:rgba(111,159,201,.26);
   --panel:#0B1822;--footer:#060E15;
+  --veil:color-mix(in srgb,var(--bg) 88%,transparent);
   color-scheme:dark;
 }

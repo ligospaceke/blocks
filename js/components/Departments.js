@@ -9,7 +9,7 @@ export const Areas = () => `<ul class="areas" aria-label="Delivery areas">${zone
 
 export const Pillars = () => `
 <div class="pillars" data-stagger>
-  <article class="pillar"><h3>Blocks</h3><p class="muted">Mawe ya 9, 7 and 5, and foundation stone.</p><ul>${names('blocks')}</ul></article>
+  <article class="pillar"><h3>Blocks</h3><p class="muted">Mawe ya 9, 7 and 5.</p><ul>${names('blocks')}</ul></article>
   <article class="pillar"><h3>Bricks</h3><p class="muted">Machine-cut and cast bricks, and other types on request.</p><ul>${names('bricks')}</ul></article>
   <article class="pillar"><h3>Sand and ballast</h3><p class="muted">Sold by the truck load.</p><ul>${names('sand')}</ul></article>
   <article class="pillar"><h3>Transport and purchases</h3><p class="muted">We move materials and buy on your behalf, for any asset. Contact us for details, including prices.</p>

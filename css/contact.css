@@ -1,4 +1,4 @@
-.contact{position:relative;overflow:hidden;padding-block:clamp(144px,16vw,208px) var(--section)}
+.contact{position:relative;padding-block:var(--section)}
 .contact .topo{opacity:.6;-webkit-mask-image:linear-gradient(180deg,#000 30%,transparent);mask-image:linear-gradient(180deg,#000 30%,transparent)}
 .contact__head{position:relative;display:grid;gap:16px;max-width:60ch;margin-bottom:64px}
 .contact__head p{color:var(--ink-2)}

@@ -43,7 +43,7 @@ export const OrderBuilder = (state) => `
     <div class="build__grid">
       <div data-reveal>
         <fieldset class="step"><legend>Truck and delivery</legend>
-          <div class="vehicles">${vehicles.map((v) => `<label class="choice"><input type="radio" name="vehicle" value="${v.id}" ${v.id === state.vehicle ? 'checked' : ''}><b>${v.name}</b><small>${v.role}</small></label>`).join('')}</div>
+          <div class="vehicles">${vehicles.map((v) => `<label class="choice"><input type="radio" name="vehicle" value="${v.id}" ${v.id === state.vehicle ? 'checked' : ''}><b>${v.name}</b><small>${v.role}</small><span class="choice__dot" aria-hidden="true"></span></label>`).join('')}</div>
           <label class="field">Delivery area<select id="zone">${zones.map((z) => `<option value="${z.id}" ${z.id === state.zone ? 'selected' : ''}>${z.name}</option>`).join('')}</select></label>
           <label class="field">Notes for the driver (optional)<textarea id="note" placeholder="Landmark, gate colour, preferred day"></textarea></label>
         </fieldset>

@@ -2,7 +2,7 @@
 .story .topo{opacity:.7;-webkit-mask-image:linear-gradient(180deg,transparent,#000 20%,#000 80%,transparent);mask-image:linear-gradient(180deg,transparent,#000 20%,#000 80%,transparent)}
 .story__grid{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,8vw,128px)}
 .chapters{display:grid}
-.chapter{display:grid;align-content:center;gap:16px;max-width:38ch;min-height:84svh;opacity:.3;transition:opacity .7s var(--ease)}
+.chapter{display:grid;align-content:center;gap:16px;max-width:38ch;min-height:68svh;opacity:.3;transition:opacity .7s var(--ease)}
 .chapter.is-active{opacity:1}
 .chapter p{color:var(--ink-2)}
 .chapter__fig{display:none}
@@ -19,5 +19,8 @@
 .areas li{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 12px;border:1px solid var(--hair-strong);border-radius:var(--r-ctl);font-size:13px}
 .areas .icon{width:14px;height:14px;color:var(--ink-3)}
 .areas small{color:var(--ink-2);font-size:12px}
-.closer{position:relative;overflow:hidden;display:grid;justify-items:start;gap:24px;padding-block:var(--section)}
+.closer{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);align-items:center;padding-block:var(--section)}
+.closer__copy{display:grid;justify-items:start;gap:24px}
 .closer h2{max-width:22ch}
+.closer .ph{aspect-ratio:16/10;border-radius:var(--r-card)}
+@media (max-width:860px){.closer{grid-template-columns:1fr}}

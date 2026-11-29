@@ -13,3 +13,15 @@ export const Hero = () => `
   </div>
   <figure class="hero__visual"><img src="assets/images/stone-stack.jpg" alt="Tall stacks of cut stone blocks at the yard" width="1280" height="853" fetchpriority="high"></figure>
 </section>`;
+
+// Inner-page hero: same layout as the home hero, shorter. lines = two headline lines.
+export const PageHero = ({ lines, text, img, alt, extra = '' }) => `
+<section class="hero hero--page" data-io>
+  ${Topo(true)}
+  <div class="hero__copy">
+    <h1>${lines.map((l, i) => `<span class="line" style="--i:${i}"><span>${l}</span></span>`).join('')}</h1>
+    <p data-reveal style="--i:3">${text}</p>
+    ${extra}
+  </div>
+  <figure class="hero__visual"><img src="${img}" alt="${alt}"></figure>
+</section>`;

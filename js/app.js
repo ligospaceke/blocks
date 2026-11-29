@@ -2,7 +2,7 @@ import { vehicles, zones } from './data/vehicles.js';
 import { products } from './data/products.js';
 import { loadConfig } from './data/prices.js';
 import { Navbar, mountNavbar, setActive } from './components/Navbar.js';
-import { Footer } from './components/Footer.js';
+import { Footer, mountFooter } from './components/Footer.js';
 import * as Home from './pages/Home.js';
 import * as About from './pages/About.js';
 import * as Contact from './pages/Contact.js';
@@ -35,7 +35,7 @@ const routes = { '': Home, about: About, contact: Contact };
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const wait = (ms) => new Promise((r) => setTimeout(r, reduce ? 0 : ms));
 const curtain = document.getElementById('curtain');
-let main, current = null, cleanup = [];
+let main, nav, current = null, cleanup = [];
 
 // Entrances: each block rises and fades once as it comes into view.
 function reveal() {
@@ -69,7 +69,9 @@ async function navigate(first = false) {
   const [seg = '', anchor = ''] = location.hash.replace(/^#\/?/, '').split('/');
   const page = routes[seg] ? seg : '';
   if (!first && page === current) return toAnchor(anchor, 'smooth');
+  nav && nav.close();
   if (!first) await cover();
+  document.documentElement.dataset.page = page || 'home';
   cleanup.forEach((f) => f()); cleanup = [];
   const P = routes[page];
   main.innerHTML = P.render(store);
@@ -91,7 +93,8 @@ async function start() {
   const app = document.getElementById('app');
   app.innerHTML = Navbar() + '<main id="main" tabindex="-1"></main>' + Footer();
   main = document.getElementById('main');
-  mountNavbar(app, store);
+  nav = mountNavbar(app, store);
+  mountFooter(app);
   document.addEventListener('click', (e) => {
     const a = e.target.closest('[data-scroll]');
     if (a) { e.preventDefault(); document.getElementById(a.getAttribute('href').slice(1))?.scrollIntoView({ behavior: 'smooth' }); }

@@ -50,7 +50,7 @@ function editor() {
   ${categories.map((c) => `<section class="card"><h2>${c.label}</h2>${products.filter((p) => p.category === c.id).map((p) => `
     <div class="arow" data-id="${p.id}"><div><b>${p.name}</b><small>${p.spec}</small></div>
       <label><span class="muted" style="font-size:12px">KES per ${p.unit}</span><input type="number" min="0" step="1" placeholder="On request" value="${val(live_(p.id).price)}" data-price></label>
-      <label class="sw"><input type="checkbox" data-avail ${live_(p.id).available ? 'checked' : ''}>In stock</label></div>`).join('')}</section>`).join('')}
+      <label class="sw"><input type="checkbox" role="switch" data-avail ${live_(p.id).available ? 'checked' : ''}><span class="sw__track"><span class="sw__knob"></span></span><span>In stock</span></label></div>`).join('')}</section>`).join('')}
   <section class="card"><h2>Delivery fee per trip</h2>${zones.map((z) => `
     <div class="arow" data-zone="${z.id}"><div><b>${z.name}</b></div>
       <label><span class="muted" style="font-size:12px">KES per trip</span><input type="number" min="0" step="1" placeholder="On request" value="${val(cfg.zones[z.id].fee)}" data-fee></label><span></span></div>`).join('')}</section>
