@@ -1,27 +1,31 @@
 {
-  "whatsapp": "254700000000",
+  "whatsapp": "254700181910",
   "products": {
-    "hollow-6": {
+    "mawe-9": {
       "price": null,
       "available": true
     },
-    "hollow-4": {
+    "mawe-7": {
       "price": null,
       "available": true
     },
-    "solid": {
+    "mawe-5": {
       "price": null,
       "available": true
     },
-    "cabro-60": {
+    "foundation-stone": {
       "price": null,
       "available": true
     },
-    "cabro-80": {
+    "brick-machine": {
       "price": null,
       "available": true
     },
-    "sand-building": {
+    "brick-cast": {
+      "price": null,
+      "available": true
+    },
+    "brick-other": {
       "price": null,
       "available": true
     },
@@ -29,7 +33,7 @@
       "price": null,
       "available": true
     },
-    "sand-plaster": {
+    "ballast": {
       "price": null,
       "available": true
     }

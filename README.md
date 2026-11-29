@@ -1,4 +1,4 @@
-# The Builder’s Collection
+# Susan Imara Logistics
 
 HTML, CSS and native ES modules. No build step, no packages.
 
@@ -21,7 +21,8 @@ On plain static hosting (no Node) the site reads data/prices.json directly: use 
 The order builder and the contact form both build a WhatsApp message and open WhatsApp to the number set in the admin panel.
 
 ## What to edit
-- js/data/business.js: phone, location, and mapQuery (set it to the exact yard so the map pins it)
+- js/data/business.js: name, phone (read from the invoice stamp, please confirm), address, and mapQuery (set it to the exact yard so the map pins it)
+- assets/logo-mark.svg: the logo mark redrawn from the invoice; assets/logo-original.png is the raw scan crop
 - js/data/products.js: names, specs, photos
 - js/data/vehicles.js: trucks, capacities (sample numbers), delivery areas
 - js/data/gallery.js: gallery photos

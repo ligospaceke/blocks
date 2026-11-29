@@ -1,6 +1,6 @@
 import { categories, byId, priceLine } from '../data/products.js';
 import { vehicles, zones } from '../data/vehicles.js';
-import { waLink } from '../data/business.js';
+import { waLink, business } from '../data/business.js';
 import { icon, tweenText } from './ui.js';
 
 const unit = (p, q) => (p.unit === 'load' ? (q === 1 ? 'load' : 'loads') : q === 1 ? 'piece' : 'pieces');
@@ -11,16 +11,17 @@ export function summarise(state) {
   const v = vehicles.find((x) => x.id === state.vehicle) || vehicles[0];
   const z = zones.find((x) => x.id === state.zone) || zones[0];
   const lines = Object.entries(state.items).map(([id, q]) => ({ p: byId[id], q })).filter((l) => l.p && l.q > 0 && l.p.available !== false);
-  let trips = 0;
+  // Sand, ballast and stone sold by the load count one trip per load; pieces are packed by the truck's capacity.
+  let trips = lines.filter((l) => l.p.unit === 'load').reduce((n, l) => n + l.q, 0);
   for (const c of categories) {
-    const qty = lines.filter((l) => l.p.category === c.id).reduce((s, l) => s + l.q, 0);
-    if (qty) trips += Math.ceil(qty / (v.capacity[c.id] || 1));
+    const pieces = lines.filter((l) => l.p.category === c.id && l.p.unit !== 'load').reduce((n, l) => n + l.q, 0);
+    if (pieces) trips += Math.ceil(pieces / (v.capacity[c.id] || 1));
   }
   const materials = lines.length && lines.every((l) => l.p.price != null) ? lines.reduce((s, l) => s + l.p.price * l.q, 0) : null;
   const delivery = z.fee != null ? z.fee * trips : null;
   const total = materials != null && delivery != null ? materials + delivery : null;
   const text = [
-    'Hello The Builder’s Collection, I’d like to order:', '',
+    `Hello ${business.name}, I’d like to order:`, '',
     ...lines.map((l) => `- ${l.p.name}: ${l.q} ${unit(l.p, l.q)}`), '',
     `Truck: ${v.name} (about ${trips} ${trips === 1 ? 'trip' : 'trips'})`,
     `Deliver to: ${z.name}`,

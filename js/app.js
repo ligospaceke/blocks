@@ -87,7 +87,7 @@ async function navigate(first = false) {
 async function start() {
   const boot = new Promise((r) => setTimeout(r, reduce ? 0 : 1900));
   await loadConfig();
-  Object.keys(store.state.items).filter((id) => products.find((p) => p.id === id)?.available === false).forEach((id) => store.setQty(id, 0));
+  Object.keys(store.state.items).filter((id) => !products.find((p) => p.id === id) || products.find((p) => p.id === id).available === false).forEach((id) => store.setQty(id, 0));
   const app = document.getElementById('app');
   app.innerHTML = Navbar() + '<main id="main" tabindex="-1"></main>' + Footer();
   main = document.getElementById('main');

@@ -1,20 +1,23 @@
 // Names, specs and photos live here. Prices are managed from admin.html (stored in data/prices.json).
-// image: null shows no photo. Add a file to assets/images and point to it here.
+// Until a price is set, the site tells customers to contact you for it.
 export const categories = [
   { id: 'blocks', label: 'Blocks' },
-  { id: 'cabro', label: 'Cabro' },
-  { id: 'sand', label: 'Sand' },
+  { id: 'bricks', label: 'Bricks' },
+  { id: 'sand', label: 'Sand and ballast' },
 ];
 export const products = [
-  { id: 'hollow-6', category: 'blocks', name: 'Hollow block, 6 inch', spec: '6 in wall, 9 × 18 in face', use: 'Load-bearing and outer walls', unit: 'piece', price: null, available: true, image: null },
-  { id: 'hollow-4', category: 'blocks', name: 'Hollow block, 4 inch', spec: '4 in wall, 9 × 18 in face', use: 'Partition walls', unit: 'piece', price: null, available: true, image: null },
-  { id: 'solid', category: 'blocks', name: 'Solid concrete block', spec: 'Full concrete, no voids', use: 'Foundations and retaining walls', unit: 'piece', price: null, available: true, image: 'assets/images/solid.jpg' },
-  { id: 'cabro-60', category: 'cabro', name: 'Interlocking cabro, 60 mm', spec: '200 × 100 mm, 60 mm thick', use: 'Walkways and car parking', unit: 'piece', price: null, available: true, image: null },
-  { id: 'cabro-80', category: 'cabro', name: 'Interlocking cabro, 80 mm', spec: '200 × 100 mm, 80 mm thick', use: 'Driveways and heavier traffic', unit: 'piece', price: null, available: true, image: null },
-  { id: 'sand-building', category: 'sand', name: 'Building sand', spec: 'Sold by the truck load', use: 'Mortar and general building', unit: 'load', price: null, available: true, image: null },
-  { id: 'sand-river', category: 'sand', name: 'River sand', spec: 'Sold by the truck load', use: 'Concrete mixes and screeds', unit: 'load', price: null, available: true, image: null },
-  { id: 'sand-plaster', category: 'sand', name: 'Plastering sand', spec: 'Sold by the truck load', use: 'Smooth plaster and finishing', unit: 'load', price: null, available: true, image: null },
+  { id: 'mawe-9', category: 'blocks', name: 'Mawe ya 9', spec: '9 inch building stone', use: 'Walling', unit: 'piece', price: null, available: true, image: null },
+  { id: 'mawe-7', category: 'blocks', name: 'Mawe ya 7', spec: '7 inch building stone', use: 'Walling', unit: 'piece', price: null, available: true, image: null },
+  { id: 'mawe-5', category: 'blocks', name: 'Mawe ya 5', spec: '5 inch building stone', use: 'Walling', unit: 'piece', price: null, available: true, image: null },
+  { id: 'foundation-stone', category: 'blocks', name: 'Foundation stone', spec: 'Sold by the truck load', use: 'Foundations', unit: 'load', price: null, available: true, image: null },
+  { id: 'brick-machine', category: 'bricks', name: 'Machine-cut bricks', spec: 'Cut and shaped by machine', use: 'Walling', unit: 'piece', price: null, available: true, image: 'assets/images/machine-1.jpg' },
+  { id: 'brick-cast', category: 'bricks', name: 'Cast bricks', spec: 'Cast in moulds', use: 'Walling', unit: 'piece', price: null, available: true, image: null },
+  { id: 'brick-other', category: 'bricks', name: 'Other bricks', spec: 'Tell us the type and size you need', use: 'On request', unit: 'piece', price: null, available: true, image: null },
+  { id: 'sand-river', category: 'sand', name: 'River sand', spec: 'Sold by the truck load', use: 'Building and concrete work', unit: 'load', price: null, available: true, image: 'assets/images/sand-heaps.jpg' },
+  { id: 'ballast', category: 'sand', name: 'Ballast', spec: 'Sold by the truck load', use: 'Concrete and base work', unit: 'load', price: null, available: true, image: 'assets/images/ballast-1.jpg' },
 ];
 export const byId = Object.fromEntries(products.map((p) => [p.id, p]));
-export const formatPrice = (p) => (p == null ? 'Price on request' : `KES ${p.toLocaleString('en-KE')}`);
-export const priceLine = (p) => (p.price == null ? 'Price on request' : `${formatPrice(p.price)} per ${p.unit}`);
+export const formatPrice = (p) => (p == null ? 'Contact us for the price' : `KES ${p.toLocaleString('en-KE')}`);
+export const priceLine = (p) => (p.price == null ? 'Contact us for the price' : `${formatPrice(p.price)} per ${p.unit}`);
+// How much one tap of + adds: single loads for sand and stone by the truck, bigger steps for pieces.
+export const stepFor = (p) => (p.unit === 'load' ? 1 : p.category === 'bricks' ? 100 : 50);

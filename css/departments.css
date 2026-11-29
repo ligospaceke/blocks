@@ -3,7 +3,9 @@
 .intro .topo{opacity:.8;-webkit-mask-image:linear-gradient(180deg,#000 40%,transparent);mask-image:linear-gradient(180deg,#000 40%,transparent)}
 .intro__copy{position:relative;display:grid;gap:24px;max-width:52ch}
 .intro__copy p{color:var(--ink-2);max-width:46ch}
-.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(248px,1fr));gap:48px}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(232px,1fr));gap:48px}
+.services{display:grid;gap:24px;justify-items:start;max-width:64ch}
+.services__actions{display:flex;flex-wrap:wrap;gap:12px}
 .pillar{display:grid;align-content:start;gap:12px;padding-top:24px;border-top:1px solid var(--hair-strong)}
 .pillar ul{display:grid;gap:4px;margin-top:8px;font-size:13px;color:var(--ink-2)}
 .fleet{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px}

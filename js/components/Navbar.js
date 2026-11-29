@@ -1,8 +1,9 @@
-import { brickMark, icon } from './ui.js';
+import { logoMark, icon } from './ui.js';
+import { business } from '../data/business.js';
 export const Navbar = () => `
 <header class="nav">
   <div class="container nav__bar">
-    <a class="brand" href="#/">${brickMark()}<span class="brand__name">The Builder’s Collection</span></a>
+    <a class="brand" href="#/">${logoMark(36)}<span class="brand__text"><span class="brand__name">${business.name}</span><span class="brand__tag">${business.tagline}</span></span></a>
     <nav class="nav__links" aria-label="Main">
       <a href="#/" data-route="">Home and gallery</a>
       <a href="#/about" data-route="about">About and catalogue</a>

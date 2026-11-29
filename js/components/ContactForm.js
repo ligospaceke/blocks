@@ -2,7 +2,7 @@ import { zones } from '../data/vehicles.js';
 import { business, waLink } from '../data/business.js';
 import { icon } from './ui.js';
 
-const topics = ['A quote for materials', 'Delivery question', 'Something else'];
+const topics = ['A quote for materials', 'Transport', 'Buying on my behalf', 'Something else'];
 
 export const ContactForm = () => `
 <form class="cform" novalidate>

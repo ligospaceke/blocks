@@ -1,4 +1,4 @@
-/* Laterite and basalt: red Kajiado earth, dark volcanic stone, sandstone paper, one moss green from the fleet. */
+/* Brand colours taken from the Susan Imara Logistics invoice: steel blue and brick orange on clean white. */
 :root{
   --font-head:'Archivo',system-ui,sans-serif;
   --font-body:'IBM Plex Sans',system-ui,sans-serif;
@@ -7,22 +7,21 @@
   --section:clamp(96px,12vw,176px);
   --ease:cubic-bezier(.22,1,.36,1);
   --ease-cine:cubic-bezier(.76,0,.24,1);
-}
-[data-theme="dark"]{
-  --bg:#0B0F0E;--card:#121816;--raised:#18201D;
-  --ink:#ECE5D6;--ink-2:#B3AD9F;--ink-3:#8C897E;
-  --hair:rgba(236,229,214,.12);--hair-strong:rgba(236,229,214,.26);
-  --accent:#E2683A;--accent-hover:#EC7B50;--on-accent:#1A0E08;
-  --moss:#8FA66A;--topo:rgba(236,229,214,.14);
-  --panel:#141B18;--footer:#070A09;
-  color-scheme:dark;
+  --accent:#EE9B62;--accent-hover:#F3AB78;--on-accent:#1E1208;
 }
 [data-theme="light"]{
-  --bg:#EFE9DC;--card:#F7F3EA;--raised:#E6DFCF;
-  --ink:#161A18;--ink-2:#4A4F4A;--ink-3:#686B63;
-  --hair:rgba(22,26,24,.12);--hair-strong:rgba(22,26,24,.28);
-  --accent:#B8441A;--accent-hover:#A53B15;--on-accent:#FBF6EC;
-  --moss:#5F7A3D;--topo:rgba(22,26,24,.16);
-  --panel:#1A211E;--footer:#101412;
+  --bg:#F5F8FB;--card:#FFFFFF;--raised:#E9F0F6;
+  --ink:#10202E;--ink-2:#41566A;--ink-3:#586C80;
+  --hair:rgba(16,32,46,.12);--hair-strong:rgba(16,32,46,.28);
+  --brand:#507EA6;--brand-ink:#2E5F8A;--topo:rgba(80,126,166,.24);
+  --panel:#12263A;--footer:#0E1D2C;
   color-scheme:light;
+}
+[data-theme="dark"]{
+  --bg:#09131C;--card:#0F1E2B;--raised:#152A3B;
+  --ink:#E8EEF3;--ink-2:#A9B9C7;--ink-3:#8499AB;
+  --hair:rgba(232,238,243,.12);--hair-strong:rgba(232,238,243,.26);
+  --brand:#6F9FC9;--brand-ink:#8DB6DA;--topo:rgba(111,159,201,.26);
+  --panel:#0B1822;--footer:#060E15;
+  color-scheme:dark;
 }

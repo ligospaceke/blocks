@@ -43,15 +43,14 @@ button,input,select,textarea{font:inherit;color:inherit}
 .line>span{display:block;transform:translateY(105%);transition:transform 1s var(--ease-cine);transition-delay:calc(var(--i,0) * 110ms)}
 .is-in .line>span{transform:none}
 /* Curtain: first-load loader and page transition share one object */
-.curtain{position:fixed;inset:0;z-index:200;display:grid;place-content:center;justify-items:center;gap:24px;background:var(--footer);color:#ECE5D6;will-change:transform}
-.curtain svg{width:72px;height:auto;overflow:visible}
-.curtain .accent{fill:#E2683A}
-.curtain__bar{width:160px;height:1px;background:rgba(236,229,214,.18);overflow:hidden;opacity:0}
-.curtain__bar i{display:block;height:100%;background:#ECE5D6;transform:scaleX(0);transform-origin:left}
-.curtain--boot svg rect{opacity:0;transform:translateY(-8px);animation:lay .5s var(--ease) forwards;animation-delay:calc(var(--n) * 140ms)}
+.curtain{position:fixed;inset:0;z-index:200;display:grid;place-content:center;justify-items:center;gap:24px;background:var(--footer);color:#E8EEF3;will-change:transform}
+.curtain__logo{width:88px;height:88px}
+.curtain__bar{width:160px;height:1px;background:rgba(232,238,243,.18);overflow:hidden;opacity:0}
+.curtain__bar i{display:block;height:100%;background:#E8EEF3;transform:scaleX(0);transform-origin:left}
+.curtain--boot .curtain__logo{animation:laid 1.2s steps(10,end) both}
 .curtain--boot .curtain__bar{opacity:1}
 .curtain--boot .curtain__bar i{animation:fill 1.5s var(--ease-cine) forwards}
-@keyframes lay{to{opacity:1;transform:none}}
+@keyframes laid{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}
 @keyframes fill{to{transform:scaleX(1)}}
 /* Theme switch: a circle opens from the toggle */
 ::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}

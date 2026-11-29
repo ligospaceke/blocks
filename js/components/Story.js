@@ -2,9 +2,9 @@ import { Topo } from './Topo.js';
 import { Areas } from './Departments.js';
 
 const chapters = [
-  { t: 'Made at the yard', p: 'Blocks and cabro are made on site in Kajiado South. Sand is stocked at the same yard, ready to load.', img: 'assets/images/yard-pile.jpg', alt: 'A heap of grey blocks beside a boundary wall' },
+  { t: 'Stacked and ready at the yard', p: 'Mawe ya 9, 7 and 5, machine-cut and cast bricks, river sand and ballast are stocked at the yard, ready to load.', img: 'assets/images/stone-stack.jpg', alt: 'Tall stacks of cut stone blocks at the yard' },
   { t: 'Loaded on our own trucks', p: 'Your order goes onto our tippers and canters, matched to the size of the job and the road to your site.', img: 'assets/images/fuso-canter.jpg', alt: 'A canter truck loaded with stacked blocks' },
-  { t: 'Tipped at your gate', p: 'We deliver across Kimana, Rombo, Loitokitok and Entonet and tip the load where you need it.', img: 'assets/images/hero.jpg', alt: 'A tipper truck tipping a load of grey blocks onto the ground', areas: true },
+  { t: 'Tipped at your gate', p: 'We deliver across Kimana, Rombo, Loitokitok and Entonet and tip the load where you need it. For transport or purchases on any asset, contact us for details, including prices.', img: 'assets/images/hero.jpg', alt: 'A tipper truck tipping a load of grey blocks onto the ground', areas: true },
 ];
 
 export const Story = () => `

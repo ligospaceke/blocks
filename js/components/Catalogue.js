@@ -1,13 +1,12 @@
-import { products, priceLine } from '../data/products.js';
+import { products, priceLine, stepFor } from '../data/products.js';
 import { photo } from './ui.js';
 
-const TABS = [{ id: 'all', label: 'All products' }, { id: 'blocks', label: 'Blocks' }, { id: 'cabro', label: 'Cabro' }, { id: 'sand', label: 'Sand' }];
-const STEP = { blocks: 50, cabro: 50, sand: 1 };
+const TABS = [{ id: 'all', label: 'All products' }, { id: 'blocks', label: 'Blocks' }, { id: 'bricks', label: 'Bricks' }, { id: 'sand', label: 'Sand and ballast' }];
 
 export const Catalogue = () => `
 <section class="section" id="catalogue">
   <div class="container">
-    <div class="section__head" data-reveal><h2>Catalogue</h2><p class="muted">Add what you need. Your order collects below, ready to send on WhatsApp.</p></div>
+    <div class="section__head" data-reveal><h2>Catalogue</h2><p class="muted">Add what you need and send your order on WhatsApp. We reply with prices and delivery. Contact us for details on anything not listed.</p></div>
     <div class="tabs" role="tablist" aria-label="Product categories">${TABS.map((t) => `<button class="tab" role="tab" type="button" data-tab="${t.id}">${t.label}</button>`).join('')}</div>
     <div class="pgrid" id="catalogue-list"></div>
   </div>
@@ -37,7 +36,7 @@ export function mountCatalogue(root, store) {
     if (b) {
       const id = b.closest('[data-id]').dataset.id;
       const p = products.find((x) => x.id === id);
-      store.setQty(id, (store.state.items[id] || 0) + (b.dataset.step === '+' ? STEP[p.category] : -STEP[p.category]));
+      store.setQty(id, (store.state.items[id] || 0) + (b.dataset.step === '+' ? stepFor(p) : -stepFor(p)));
     }
   });
   section.addEventListener('change', (e) => { if (e.target.matches('.stepper input')) store.setQty(e.target.closest('[data-id]').dataset.id, e.target.value); });
